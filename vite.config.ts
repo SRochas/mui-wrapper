@@ -15,6 +15,11 @@ export default defineConfig({
   plugins: [react(), babel({
     presets: [reactCompilerPreset()]
   })],
+  resolve: {
+    alias: {
+      '@components/atoms': path.resolve(dirname, 'src/components/atoms')
+    }
+  },
   test: {
     projects: [{
       extends: true,
